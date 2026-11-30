@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LearnSphere | Student Learning Resource Platform</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header & Navigation (Flexbox) -->
+  <header class="site-header">
+    <div class="container header-container">
+      <div class="brand">
+        <div>
+          <h1>LearnSphere</h1>
+          <p class="tagline">Open Academic Hub for Students</p>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#multimedia">Multimedia Lab</a></li>
+          <li><a href="#guides">Study Guides</a></li>
+          <li><a href="#announcements">Announcements</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <div class="container hero-content">
+      <h2>Empower Your Academic Journey</h2>
+      <p>
+        Access structured lecture modules, interactive video tutorials, audio summaries, 
+        and downloadable study guides curated for university and college learners.
+      </p>
+      <a href="#courses" class="btn-primary">Explore Learning Modules</a>
+    </div>
+  </section>
+
+  <!-- Main Page Layout (CSS Grid: Main Content + Sidebar) -->
+  <div class="container page-grid">
+
+    <!-- Main Content Area -->
+    <main id="main-content">
+
+      <!-- Section 1: Featured Courses (CSS Grid for Cards) -->
+      <section id="courses" class="content-section">
+        <header class="section-header">
+          <h2>Featured Learning Modules</h2>
+          <p>Browse core subjects with structured syllabi and reading materials.</p>
+        </header>
+
+        <div class="course-grid">
+          <article class="card">
+            <img 
+              src="https://unsplash.com" 
+              alt="Laptop displaying clean HTML and CSS code on a desk" 
+            />
+            <div class="card-body">
+              <span class="badge">Web Development</span>
+              <h3>Modern HTML5 &amp; CSS3 Foundations</h3>
+              <p>Master semantic markup, Flexbox, CSS Grid, and responsive layouts from scratch.</p>
+              <a href="#guides" class="card-link">View Syllabus &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img 
+              src="https://unsplash.com" 
+              alt="Mathematical equations and geometric diagrams written on a chalkboard" 
+            />
+            <div class="card-body">
+              <span class="badge">Mathematics</span>
+              <h3>Discrete Mathematics &amp; Logic</h3>
+              <p>Explore set theory, graph algorithms, combinatorics, and formal proof techniques.</p>
+              <a href="#guides" class="card-link">View Syllabus &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img 
+              src="https://unsplash.com" 
+              alt="Laboratory glassware and scientific research equipment" 
+            />
+            <div class="card-body">
+              <span class="badge">Data Science</span>
+              <h3>Introduction to Statistical Analysis</h3>
+              <p>Learn probability distributions, hypothesis testing, and data interpretation.</p>
+              <a href="#guides" class="card-link">View Syllabus &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 2: Multimedia Learning Lab (Figure, Video, Audio) -->
+      <section id="multimedia" class="content-section">
+        <header class="section-header">
+          <h2>Multimedia Learning Lab</h2>
+          <p>Reinforce concepts through visual diagrams, recorded lectures, and audio podcasts.</p>
+        </header>
+
+        <!-- Figure & Figcaption -->
+        <figure class="featured-figure">
+          <img 
+            src="https://unsplash.com" 
+            alt="Students collaborating with laptops and notebooks during a study workshop" 
+          />
+          <figcaption>
+            <strong>Figure 1:</strong> Peer-to-peer collaborative study session. Active recall and group problem-solving improve retention by up to 40%.
+          </figcaption>
+        </figure>
+
+        <!-- Video & Audio Grid (Flexbox) -->
+        <div class="media-flex">
+          <article class="media-box">
+            <h3>Video Lecture: Understanding the DOM</h3>
+            <p>Watch this short visual walkthrough on how browsers parse semantic HTML documents.</p>
+            <video controls poster="https://unsplash.com">
+              <source src="https://googleapis.com" type="video/mp4" />
+              Your browser does not support the HTML5 video tag.
+            </video>
+          </article>
+
+          <article class="media-box">
+            <h3>Audio Podcast: Effective Exam Revision</h3>
+            <p>Listen to our 5-minute academic study tip episode on spaced repetition techniques.</p>
+            <audio controls>
+              <source src="https://soundhelix.com" type="audio/mpeg" />
+              Your browser does not support the HTML5 audio element.
+            </audio>
+            <ul class="key-takeaways">
+              <li>Review notes within 24 hours of lecture</li>
+              <li>Use Pomodoro intervals (25m study / 5m break)</li>
+              <li>Practice past workshop problems without notes</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 3: Study Guides & External Resources -->
+      <section id="guides" class="content-section">
+        <header class="section-header">
+          <h2>Essential Study Guides &amp; Documentation</h2>
+          <p>Curated cheat sheets and official web documentation for quick reference.</p>
+        </header>
+
+        <ul class="resource-list">
+          <li>
+            <strong>MDN Web Docs (HTML &amp; CSS Reference):</strong> 
+            Comprehensive documentation for semantic tags and layout modules. 
+            <a href="https://mozilla.org" target="_blank" rel="noopener">Visit MDN &nearr;</a>
+          </li>
+          <li>
+            <strong>W3C Web Accessibility Initiative (WAI):</strong> 
+            Guidelines for writing accessible alt text and keyboard-friendly navigation. 
+            <a href="https://w3.org" target="_blank" rel="noopener">Read Guidelines &nearr;</a>
+          </li>
+          <li>
+            <strong>CSS-Tricks Complete Guide to Flexbox &amp; Grid:</strong> 
+            Visual reference sheets for alignment, wrapping, and grid tracks. 
+            <a href="https://css-tricks.com" target="_blank" rel="noopener">Explore Guides &nearr;</a>
+          </li>
+        </ul>
+      </section>
+
+    </main>
+
+    <!-- Sidebar / Secondary Information Area -->
+    <aside id="announcements" class="sidebar" aria-label="Academic Announcements and Schedule">
+      <div class="sidebar-widget">
+        <h3>Academic Announcements</h3>
+        <ul class="announcement-list">
+          <li>
+            <span class="date">Nov 30, 2026</span>
+            <strong>Week 1 Workshop Submission</strong>
+            <p>Upload your responsive HTML/CSS project folder before Friday at 11:59 PM.</p>
+          </li>
+          <li>
+            <span class="date">Dec 04, 2026</span>
+            <strong>Live Q&amp;A: CSS Grid Mastery</strong>
+            <p>Join the online tutor desk in Room 302 or via the student portal.</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="sidebar-widget">
+        <h3>Weekly Study Checklist</h3>
+        <ol class="checklist">
+          <li>Complete semantic HTML wireframe</li>
+          <li>Validate images &amp; multimedia controls</li>
+          <li>Test Flexbox wrapping on mobile screens</li>
+          <li>Verify CSS Grid column breakpoints</li>
+        </ol>
+      </div>
+
+      <div class="sidebar-widget">
+        <h3>Quick Links</h3>
+        <ul class="quick-links">
+          <li><a href="#courses">Course Catalog</a></li>
+          <li><a href="#multimedia">Video &amp; Audio Lab</a></li>
+          <li><a href="#guides">Reference Library</a></li>
+          <li><a href="#top">Back to Top &uarr;</a></li>
+        </ul>
+      </div>
+    </aside>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <div>
+        <strong>LearnSphere Student Resource Platform</strong>
+      </div>
+      <p>&copy; 2026 LearnSphere Academic Commons. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
