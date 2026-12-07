@@ -1,0 +1,182 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #283593;
+    color: white;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h2 {
+    font-size: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #ffcc80;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #e8eaf6;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.hero h1 {
+    color: #283593;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 17px;
+    color: #555;
+}
+
+/* Main Container */
+.container {
+    width: 85%;
+    margin: 40px auto;
+}
+
+.container h2 {
+    color: #283593;
+    margin-bottom: 25px;
+    font-size: 26px;
+}
+
+/* Course Grid */
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+/* Course Cards */
+.course-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+}
+
+.course-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.course-content {
+    padding: 20px;
+}
+
+.course-content h3 {
+    color: #283593;
+    margin-bottom: 12px;
+}
+
+.course-content p {
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+/* Categories */
+.category {
+    display: inline-block;
+    background: #e8eaf6;
+    color: #283593;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin: 3px 0;
+}
+
+.level {
+    display: inline-block;
+    background: #e0f2f1;
+    color: #00796b;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* Course Overview */
+.info-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.info-box ul {
+    padding-left: 25px;
+    line-height: 2;
+}
+
+/* Total Study Time */
+.total {
+    background: #283593;
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+/* Footer */
+footer {
+    background: #283593;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 50px;
+}
+
+/* Responsive Design */
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .container {
+        width: 92%;
+    }
+}
